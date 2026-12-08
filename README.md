@@ -63,3 +63,8 @@ A clean Chrome profile exercised the worked comparison, blank field creation, gr
 
 Fixtures are generated examples with no partner observations, identities or third-party datasets. The illustration and patterns were created for this project. The evidence page links to source studies and supplier guidance.
 
+## License
+
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the strip cut patterns in [website/products/wool-ridge/kit/](website/products/wool-ridge/kit/)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).
