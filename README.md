@@ -63,6 +63,12 @@ A clean Chrome profile exercised the worked comparison, blank field creation, gr
 
 Fixtures are generated examples with no partner observations, identities or third-party datasets. The illustration and patterns were created for this project. The evidence page links to source studies and supplier guidance.
 
+## Cite
+
+Haddad H. (2026). Wool Ridge v1.0.1 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847332
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
