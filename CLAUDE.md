@@ -25,7 +25,7 @@ Read `README.md` first, then `integration/README.md` for how the page reaches th
   `oasisagritech.org/products/wool-ridge/*` and `www.`). Deploy = `npx wrangler deploy` from the repo
   root (ask first). The main site (`oasisagritech-site`) has no Wool Ridge copy.
 - Homepage card and `products.json` entry: the Drumline overlay Worker
-  (`C:\Users\hadda\code\oasis-drumline\website\worker\src\index.js`, `WOOL_RIDGE` object,
+  (`oasis-drumline\website\worker\src\index.js`, `WOOL_RIDGE` object,
   commit 6fac6f7). Change the card text there, not here.
 - Species-project index link: `oasisagritech-website` commit 6ba4b15.
 - `.html` URLs redirect (307) to the trailing-slash form; that is expected.
