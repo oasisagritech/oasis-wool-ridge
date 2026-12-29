@@ -6,7 +6,7 @@ enough to pay for the wool and the labour? Stage: research prototype, bench test
 (offline field notebook), fabrication templates, printable sheets and bench/field protocol are ready;
 no physical test or partner data yet. All example data is synthetic.
 
-Read `README.md` first, then `integration/README.md` for how the page reaches the site.
+Read `README.md` first.
 
 ## Owner and priorities (all Oasis Agritech projects)
 
@@ -20,13 +20,7 @@ Read `README.md` first, then `integration/README.md` for how the page reaches th
 
 ## How the live page is served
 
-- Page: https://oasisagritech.org/products/wool-ridge/ comes from this repo's **own** Cloudflare
-  Worker `oasis-wool-ridge` (`wrangler.json`, static assets from `website/`, routes
-  `oasisagritech.org/products/wool-ridge/*` and `www.`). Deploy = `npx wrangler deploy` from the repo
-  root (ask first). The main site (`oasisagritech-site`) has no Wool Ridge copy.
-- Homepage card and `products.json` entry: the Drumline overlay Worker
-  (`oasis-drumline\website\worker\src\index.js`, `WOOL_RIDGE` object,
-  commit 6fac6f7). Change the card text there, not here.
+- Page: https://oasisagritech.org/products/wool-ridge/ is built by the main site (`oasisagritech-site`). The old per-product Worker was removed on 26 December 2026, so there is nothing to deploy from this repository.
 - Species-project index link: `oasisagritech-website` commit 6ba4b15.
 - `.html` URLs redirect (307) to the trailing-slash form; that is expected.
 

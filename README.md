@@ -1,5 +1,7 @@
 # Wool Ridge · Oasis Agritech
 
+**Prototype (TRL 2)** · bench test pending. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/wool-ridge/).
+
 Two cut patterns turn coarse sheep wool into a surface cover for a drip-irrigated potato ridge. The partner decides whether a measured gain in saleable potatoes per cubic metre pays for material and fieldwork. The software, fabrication drawings and bench protocol are ready for a first partner trial. Physical performance awaits measurement.
 
 [Open the public Wool Ridge page](https://oasisagritech.org/products/wool-ridge/)
@@ -57,15 +59,14 @@ First borrow field soil, a short drip lateral and a small fleece sample. Try two
 
 ## Verification and delivery
 
-[Wide preview](preview/wide-synthetic.png) · [Narrow preview](preview/narrow-synthetic.png) · [Staged integration and route ownership](integration/README.md).
 
-A clean Chrome profile exercised the worked comparison, blank field creation, grading, a zero-volume failure case, both template modes and rejection of impossible dimensions, and the synthetic canopy audit. Screens were inspected at 1440 and 390 CSS pixels. Local file links and downloadable assets are covered by the Node checks. The product has its own static-assets Worker. Its deployment configuration is wrangler.json. The shared homepage catalog and species-project index are maintained in their respective repositories.
+A clean Chrome profile exercised the worked comparison, blank field creation, grading, a zero-volume failure case, both template modes and rejection of impossible dimensions, and the synthetic canopy audit. Screens were inspected at 1440 and 390 CSS pixels. Local file links and downloadable assets are covered by the Node checks. The live page is built by the main site (`oasisagritech-site`). The old per-product Worker was removed on 26 December 2026, so there is nothing to deploy from this repository.
 
 Fixtures are generated examples with no partner observations, identities or third-party datasets. The illustration and patterns were created for this project. The evidence page links to source studies and supplier guidance.
 
 ## Cite
 
-Haddad H. (2026). Wool Ridge v1.0.1 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847332
+Haddad H. (2026). Wool Ridge v1.0.2 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847332
 
 This DOI always resolves to the latest archived version.
 

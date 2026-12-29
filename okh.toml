@@ -9,7 +9,7 @@
 okhv = "2.4"
 name = "Wool Ridge"
 repo = "https://github.com/oasisagritech/oasis-wool-ridge"
-version = "1.0.1"
+version = "1.0.2"
 release = "https://doi.org/10.5281/zenodo.24847332"
 license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
 licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
